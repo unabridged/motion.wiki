@@ -1,5 +1,1 @@
-Welcome to the motion wiki!
-
-# Error information
-
-* [[IncorrectRevisionError]]
+Welcome to the Motion wiki!
